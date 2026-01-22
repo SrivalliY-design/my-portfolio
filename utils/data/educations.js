@@ -1,7 +1,7 @@
 export const educations = [
   {
     id: 1,
-    title: "Bachelor Degree (CSE-AIML)",
+    title: "Bachelor Of Engineering (CSE-AIML)",
     duration: "2021 - 2025",
     institution: "Visveshwarayya Technological University, Belagavi",
     percentage: "Percentage:83.88%",

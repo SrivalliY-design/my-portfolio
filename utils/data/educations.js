@@ -1,20 +1,23 @@
 export const educations = [
   {
     id: 1,
-    title: "Bachelor Degree",
-    duration: "2020 - Present",
-    institution: "National University of Bangladesh",
+    title: "Bachelor Degree (CSE-AIML)",
+    duration: "2021 - 2025",
+    institution: "Visveshwarayya Technological University, Belagavi",
+    percentage: "Percentage:83.88%",
   },
   {
     id: 2,
-    title: "Higher Secondary Certificate",
-    duration: "2018 - 2020",
-    institution: "Noakhali Islamia Kamil Madrasah",
+    title: "PUC II (PCMB)",
+    duration: "2019 - 2021",
+    institution: "Pavan Pre-University, Kurugodu",
+    percentage: "Percentage:79.83%",
   },
   {
     id: 3,
-    title: "Secondary School Certificate",
-    duration: "2008 - 2018",
-    institution: "Baitus Saif Islamia Madrasah",
+    title: "SSLC (10th)",
+    duration: "2018 - 2019",
+    institution: "Pavan Residential School, Kurugodu",
+    percentage: "Percentage:74.72%",
   }
 ]
